@@ -48,10 +48,11 @@ Contributions are welcome!
 
 ## Credits
 
-This is a community fork of [mnfjorge/hacs-nomaiq](https://github.com/mnfjorge/hacs-nomaiq), built on work from several other forks:
+This is a community fork of [mnfjorge/hacs-nomaiq](https://github.com/mnfjorge/hacs-nomaiq), built mainly on tszulc's fork. Other forks (markosluga, dnlbck, bains9, elynch303, goofee76, kiddkao, Teasecake) were reviewed, but their code isn't included yet.
+
+
 
 - [tszulc](https://github.com/tszulc/hacs-nomaiq): humidifier, dehumidifier and plug support, availability handling, diagnostics and tests.
-- [markosluga](https://github.com/markosluga/hacs-nomaiq), [goofee76](https://github.com/goofee76/hacs-nomaiq) and [kiddkao](https://github.com/kiddkao/hacs-nomaiq): earlier dehumidifier and humidifier work.
 - [gravyflex/noma-iq-homeassistant](https://github.com/gravyflex/noma-iq-homeassistant): dehumidifier property mapping.
 
 The humidifier timer mapping was captured from a real AY028MHU1 device.
