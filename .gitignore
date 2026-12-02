@@ -36,3 +36,5 @@ ENV/
 # Local Codex configuration
 /.codex/
 devices.txt
+diagnostics/
+*.swp

@@ -29,6 +29,8 @@ HUMIDIFIER_SELECTS = (
     ("night_mode", "boolean", "Unit lights", {"Dim": 1, "Bright": 0}),
     ("vapour_setting", "integer", "Mist output", {"Low": 1, "Medium": 3, "High": 7}),
     ("mist_setting", "integer", "Mist temperature", {"Cool": 1, "Warm": 2}),
+    # Captured from the app's timer options; 3 has not been observed.
+    ("timer_setting", "integer", "Timer", {"Off": 0, "2 hours": 1, "4 hours": 2, "8 hours": 4}),
 )
 
 

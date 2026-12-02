@@ -89,7 +89,7 @@ The device only accepts multiples of 5 for target humidity. Home Assistant's +/-
 | `change_filter` | Replace filter alert. The state is unknown until the device reports a value. |
 | `vapour_setting` | Mist output select. Low is `1`, Medium is `3`, and High is `7`. |
 | `mist_setting` | Mist temperature select. Cool is `1` and Warm is `2`. |
-| `timer_setting` | Raw values are available in diagnostics. Labeled captures are needed to map the timer options. |
+| `timer_setting` | Timer select. Off is `0`, 2 hours is `1`, 4 hours is `2`, and 8 hours is `4`. Value `3` hasn't been observed. |
 | `refill_timer`, `filter_replace` | Available in diagnostics. Both were unset in the startup captures. |
 | `version` | Firmware shown on the Home Assistant device page when reported. |
 
