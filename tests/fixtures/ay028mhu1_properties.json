@@ -1,0 +1,18 @@
+{
+  "model_number": "AY028MHU1",
+  "oem_model": "ultra-humidifier-dhp",
+  "properties": {
+    "change_filter": {"base_type": "boolean", "read_only": true},
+    "filter_replace": {"base_type": "boolean", "read_only": false},
+    "mist_setting": {"base_type": "integer", "read_only": false},
+    "night_mode": {"base_type": "boolean", "read_only": false},
+    "power_switch": {"base_type": "boolean", "read_only": false},
+    "refill_timer": {"base_type": "integer", "read_only": false},
+    "timer_setting": {"base_type": "integer", "read_only": false},
+    "vapour_setting": {"base_type": "integer", "read_only": false},
+    "version": {"base_type": "string", "read_only": true},
+    "voice_data": {"base_type": "string", "read_only": false},
+    "water_runout": {"base_type": "boolean", "read_only": true}
+  },
+  "timer_captures": {"0": "No timer", "1": "2h", "2": "4h", "4": "8h"}
+}

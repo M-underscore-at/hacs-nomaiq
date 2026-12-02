@@ -1,0 +1,3 @@
+pytest
+homeassistant
+ayla_iot_unofficial>=1.5.0
