@@ -83,7 +83,7 @@ The device only accepts multiples of 5 for target humidity. Home Assistant's +/-
 
 | Ayla property | Home Assistant behavior |
 |---|---|
-| `power_switch` | Humidifier power |
+| `power_switch` | Power switch. Not a `humidifier` entity, because the device has no humidity reading or target. |
 | `night_mode` | Unit lights select. The app shows Bright for the captured `0` state, so the other boolean value is mapped to Dim. |
 | `water_runout` | Water tank empty alert |
 | `change_filter` | Replace filter alert. The state is unknown until the device reports a value. |

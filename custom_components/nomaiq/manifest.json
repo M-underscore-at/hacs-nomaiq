@@ -1,7 +1,7 @@
 {
   "domain": "nomaiq",
   "name": "NomaIQ",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "codeowners": ["@M-underscore-at"],
   "config_flow": true,
   "documentation": "https://github.com/M-underscore-at/hacs-nomaiq",

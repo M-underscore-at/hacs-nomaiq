@@ -17,7 +17,7 @@ from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 from . import NomaIQConfigEntry
 from .const import DOMAIN
 from .coordinator import NomaIQDataUpdateCoordinator
-from .entity import NomaIQEntity
+from .entity import NomaIQEntity, NomaIQPropertyEntity
 from .device import is_humidifier
 
 _OPTIMISTIC_TIMEOUT = 30.0
@@ -73,9 +73,13 @@ async def async_setup_entry(
 ) -> None:
     """Set up the Noma IQ Switch platform."""
     coordinator: NomaIQDataUpdateCoordinator = entry.runtime_data
-    entities: list[NomaIQSwitchEntity] = []
+    entities: list[SwitchEntity] = []
 
     for device in coordinator.data:
+        if is_humidifier(device):
+            power = device.properties_full.get("power_switch", {})
+            if power.get("base_type") == "boolean" and not power.get("read_only", True):
+                entities.append(NomaIQHumidifierPowerSwitch(coordinator, device))
         for property_name, property_data in device.properties_full.items():
             if _is_switch_property(device, property_name, property_data):
                 entities.append(
@@ -166,3 +170,25 @@ class NomaIQSwitchEntity(NomaIQEntity, SwitchEntity):
                 if actual is not None and bool(actual) == self._optimistic_state:
                     self._optimistic_state = None
         super()._handle_coordinator_update()
+
+
+class NomaIQHumidifierPowerSwitch(NomaIQPropertyEntity, SwitchEntity):
+    """Power control for the AY028MHU1 mist humidifier."""
+
+    def __init__(
+        self,
+        coordinator: NomaIQDataUpdateCoordinator,
+        device: ayla_iot_unofficial.device.Device,
+    ) -> None:
+        super().__init__(coordinator, device, "power_switch", "Power")
+
+    @property
+    def is_on(self) -> bool | None:
+        value = self._value()
+        return None if value is None else bool(value)
+
+    async def async_turn_on(self, **kwargs: Any) -> None:
+        await self._async_set_value(1)
+
+    async def async_turn_off(self, **kwargs: Any) -> None:
+        await self._async_set_value(0)
