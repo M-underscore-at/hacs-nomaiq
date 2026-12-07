@@ -1,4 +1,4 @@
-# Noma IQ HACS integration
+# Noma IQ integration for Home Assistant
 
 ## About
 
@@ -13,21 +13,25 @@ See the [AY028MHU1 property notes](docs/technical.md#ay028mhu1-humidifier) for s
 
 ## Installation
 
-Installation is done like any other Home Assistant HACS integration.
+Install it through the Home Assistant Marketplace (formerly HACS).
 
 ### Requirements
 
-In order to setup this integration you will need:
+In order to set up this integration you will need:
 
-- A Home Assistant instance with [HACS](https://hacs.xyz/) installed.
+- Home Assistant 2026.11 or newer. On older versions, add this repository as a [HACS custom repository](https://hacs.xyz/docs/faq/custom_repositories) instead.
+- A GitHub account, which the Marketplace asks you to connect when you add a custom repository.
 
-### HACS Installation
+### Marketplace installation
 
-Click the button below:
+1. Go to **Settings > Marketplace**.
+2. Select **Add from link**.
+3. Enter `https://github.com/M-underscore-at/hacs-nomaiq` and select **Add**. If asked for a type, choose Integration.
+4. Open the repository in the list, install it, then restart Home Assistant.
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=M-underscore-at&repository=https%3A%2F%2Fgithub.com%2FM-underscore-at%2Fhacs-nomaiq&category=integration)
+You can also use this button:
 
-Or search for "Noma IQ" in the HACS store. If you don't see it there, you can [add this repository url as a HACS custom repository](https://hacs.xyz/docs/faq/custom_repositories).
+[![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=M-underscore-at&repository=https%3A%2F%2Fgithub.com%2FM-underscore-at%2Fhacs-nomaiq&category=integration)
 
 ## Home Assistant Integration
 
